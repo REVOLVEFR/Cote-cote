@@ -1296,7 +1296,87 @@
       "auto": "ufc-regle-figee",
       "rule": "ufc-v3-2026-11-08",
       "track": "ufc-temoin"
+    },
+    {
+      "id": "umxgtluoj0",
+      "publishedAt": "2026-12-10T00:30:14.419Z",
+      "sport": "mma",
+      "comp": "UFC",
+      "match": "Chris Gutierrez – Cody Haddon",
+      "market": "2",
+      "legs": null,
+      "label": "Cody Haddon gagne",
+      "kickoff": "2026-12-13T00:00:00Z",
+      "matchId": null,
+      "eventId": "06e286cfdb55fd3f115ba89b2a412e66",
+      "fighter": "Cody Haddon",
+      "teams": {
+        "home": {
+          "name": "Chris Gutierrez",
+          "crest": null
+        },
+        "away": {
+          "name": "Cody Haddon",
+          "crest": null
+        }
+      },
+      "stakePct": 0.01,
+      "modelProb": 0.7782,
+      "why": "Règle : tout combattant coté entre 1.01 et 1.3 est joué, sans exception ni sélection. Consensus à 1.29, pari pris à 1.29 (consensus, aucune cote française) contre Chris Gutierrez.",
+      "caveat": "Aucun modèle derrière ce pari : il repose uniquement sur un biais favori-outsider observé dans le passé, non établi statistiquement. Un très gros favori perd tout de même environ une fois sur dix.",
+      "odds": {
+        "betclic": null,
+        "unibet": null,
+        "winamax": null
+      },
+      "oddsTaken": 1.2850000000000001,
+      "oddsClose": null,
+      "status": "pending",
+      "score": null,
+      "auto": "ufc-regle-figee",
+      "rule": "ufc-v3-2026-11-08",
+      "track": "ufc-temoin"
+    },
+    {
+      "id": "umxgtluoj1",
+      "publishedAt": "2026-12-10T00:30:14.419Z",
+      "sport": "mma",
+      "comp": "UFC",
+      "match": "Damian Pinas – Christopher Ewert",
+      "market": "1",
+      "legs": null,
+      "label": "Damian Pinas gagne",
+      "kickoff": "2026-12-13T02:15:00Z",
+      "matchId": null,
+      "eventId": "56f5df9c85bd6d84fd7a9063efc4e581",
+      "fighter": "Damian Pinas",
+      "teams": {
+        "home": {
+          "name": "Damian Pinas",
+          "crest": null
+        },
+        "away": {
+          "name": "Christopher Ewert",
+          "crest": null
+        }
+      },
+      "stakePct": 0.01,
+      "modelProb": 0.9346,
+      "why": "Règle : tout combattant coté entre 1.01 et 1.3 est joué, sans exception ni sélection. Consensus à 1.07, pari pris à 1.08 (meilleure cote française) contre Christopher Ewert.",
+      "caveat": "Aucun modèle derrière ce pari : il repose uniquement sur un biais favori-outsider observé dans le passé, non établi statistiquement. Un très gros favori perd tout de même environ une fois sur dix.",
+      "odds": {
+        "betclic": 1.08,
+        "unibet": null,
+        "winamax": 1.04
+      },
+      "oddsTaken": 1.08,
+      "oddsClose": null,
+      "status": "pending",
+      "score": null,
+      "auto": "ufc-regle-figee",
+      "rule": "ufc-v3-2026-11-08",
+      "track": "ufc-temoin"
     }
   ],
-  "updatedAt": "2026-12-09T22:59:24.556Z"
+  "updatedAt": "2026-12-10T00:30:14.421Z"
 }
