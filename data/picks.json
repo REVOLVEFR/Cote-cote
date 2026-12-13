@@ -1291,11 +1291,12 @@
       },
       "oddsTaken": 1.245,
       "oddsClose": null,
-      "status": "pending",
-      "score": null,
+      "status": "lost",
+      "score": "Quentin Pasley 0–1 Junior Tafa",
       "auto": "ufc-regle-figee",
       "rule": "ufc-v3-2026-11-08",
-      "track": "ufc-temoin"
+      "track": "ufc-temoin",
+      "settledAt": "2026-12-13T23:24:22.373Z"
     },
     {
       "id": "umxgtluoj0",
@@ -1331,11 +1332,12 @@
       },
       "oddsTaken": 1.2850000000000001,
       "oddsClose": null,
-      "status": "pending",
-      "score": null,
+      "status": "won",
+      "score": "Chris Gutierrez 0–1 Cody Haddon",
       "auto": "ufc-regle-figee",
       "rule": "ufc-v3-2026-11-08",
-      "track": "ufc-temoin"
+      "track": "ufc-temoin",
+      "settledAt": "2026-12-13T23:24:22.374Z"
     },
     {
       "id": "umxgtluoj1",
@@ -1371,12 +1373,13 @@
       },
       "oddsTaken": 1.08,
       "oddsClose": null,
-      "status": "pending",
-      "score": null,
+      "status": "won",
+      "score": "Damian Pinas 1–0 Christopher Ewert",
       "auto": "ufc-regle-figee",
       "rule": "ufc-v3-2026-11-08",
-      "track": "ufc-temoin"
+      "track": "ufc-temoin",
+      "settledAt": "2026-12-13T23:24:22.374Z"
     }
   ],
-  "updatedAt": "2026-12-10T00:30:14.421Z"
+  "updatedAt": "2026-12-13T23:24:22.374Z"
 }
