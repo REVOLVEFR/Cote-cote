@@ -1379,7 +1379,127 @@
       "rule": "ufc-v3-2026-11-08",
       "track": "ufc-temoin",
       "settledAt": "2026-12-13T23:24:22.374Z"
+    },
+    {
+      "id": "umxqjhd270",
+      "publishedAt": "2026-12-16T19:44:30.559Z",
+      "sport": "mma",
+      "comp": "UFC",
+      "match": "Abdoul Abdouraguimov – Andreeas Binder",
+      "market": "1",
+      "legs": null,
+      "label": "Abdoul Abdouraguimov gagne",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "matchId": null,
+      "eventId": "827c86031be3d3944d169edebacfaad0",
+      "fighter": "Abdoul Abdouraguimov",
+      "teams": {
+        "home": {
+          "name": "Abdoul Abdouraguimov",
+          "crest": null
+        },
+        "away": {
+          "name": "Andreeas Binder",
+          "crest": null
+        }
+      },
+      "stakePct": 0.01,
+      "modelProb": 0.8403,
+      "why": "Règle : tout combattant coté entre 1.01 et 1.3 est joué, sans exception ni sélection. Consensus à 1.19, pari pris à 1.19 (meilleure cote française) contre Andreeas Binder.",
+      "caveat": "Aucun modèle derrière ce pari : il repose uniquement sur un biais favori-outsider observé dans le passé, non établi statistiquement. Un très gros favori perd tout de même environ une fois sur dix.",
+      "odds": {
+        "betclic": null,
+        "unibet": 1.16,
+        "winamax": 1.19
+      },
+      "oddsTaken": 1.19,
+      "oddsClose": null,
+      "status": "pending",
+      "score": null,
+      "auto": "ufc-regle-figee",
+      "rule": "ufc-v3-2026-11-08",
+      "track": "ufc-temoin"
+    },
+    {
+      "id": "umxqjhd271",
+      "publishedAt": "2026-12-16T19:44:30.559Z",
+      "sport": "mma",
+      "comp": "UFC",
+      "match": "Josef Stummer – Patryk Kaczmarczyk",
+      "market": "2",
+      "legs": null,
+      "label": "Patryk Kaczmarczyk gagne",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "matchId": null,
+      "eventId": "f2e60009d43c3aaf6da6c6ad46c42884",
+      "fighter": "Patryk Kaczmarczyk",
+      "teams": {
+        "home": {
+          "name": "Josef Stummer",
+          "crest": null
+        },
+        "away": {
+          "name": "Patryk Kaczmarczyk",
+          "crest": null
+        }
+      },
+      "stakePct": 0.01,
+      "modelProb": 0.8264,
+      "why": "Règle : tout combattant coté entre 1.01 et 1.3 est joué, sans exception ni sélection. Consensus à 1.21, pari pris à 1.21 (consensus, aucune cote française) contre Josef Stummer.",
+      "caveat": "Aucun modèle derrière ce pari : il repose uniquement sur un biais favori-outsider observé dans le passé, non établi statistiquement. Un très gros favori perd tout de même environ une fois sur dix.",
+      "odds": {
+        "betclic": null,
+        "unibet": null,
+        "winamax": null
+      },
+      "oddsTaken": 1.21,
+      "oddsClose": null,
+      "status": "pending",
+      "score": null,
+      "auto": "ufc-regle-figee",
+      "rule": "ufc-v3-2026-11-08",
+      "track": "ufc-temoin"
+    },
+    {
+      "id": "umxqjhd282",
+      "publishedAt": "2026-12-16T19:44:30.560Z",
+      "sport": "mma",
+      "comp": "UFC",
+      "match": "Khamzat Chimaev – Paulo Henrique Costa",
+      "market": "1",
+      "legs": null,
+      "label": "Khamzat Chimaev gagne",
+      "kickoff": "2027-01-01T03:00:00Z",
+      "matchId": null,
+      "eventId": "8488c2a34f7093513d463d4b2730572e",
+      "fighter": "Khamzat Chimaev",
+      "teams": {
+        "home": {
+          "name": "Khamzat Chimaev",
+          "crest": null
+        },
+        "away": {
+          "name": "Paulo Henrique Costa",
+          "crest": null
+        }
+      },
+      "stakePct": 0.01,
+      "modelProb": 0.8475,
+      "why": "Règle : tout combattant coté entre 1.01 et 1.3 est joué, sans exception ni sélection. Consensus à 1.18, pari pris à 1.18 (consensus, aucune cote française) contre Paulo Henrique Costa.",
+      "caveat": "Aucun modèle derrière ce pari : il repose uniquement sur un biais favori-outsider observé dans le passé, non établi statistiquement. Un très gros favori perd tout de même environ une fois sur dix.",
+      "odds": {
+        "betclic": null,
+        "unibet": null,
+        "winamax": null
+      },
+      "oddsTaken": 1.18,
+      "oddsClose": null,
+      "status": "pending",
+      "score": null,
+      "auto": "ufc-regle-figee",
+      "rule": "ufc-v3-2026-11-08",
+      "track": "ufc-temoin"
     }
   ],
-  "updatedAt": "2026-12-13T23:24:22.374Z"
+  "updatedAt": "2026-12-16T19:44:30.561Z"
 }
