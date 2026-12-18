@@ -1,299 +1,27 @@
 {
-  "updatedAt": "2026-12-11T21:56:49.606Z",
+  "updatedAt": "2026-12-18T11:16:28.119Z",
   "fixtures": [
     {
-      "matchId": "564782",
-      "comp": "PD",
-      "kickoff": "2026-12-12T13:00:00Z",
-      "home": "Levante",
-      "away": "Alavés",
-      "markets": [
-        {
-          "market": "1",
-          "best": 2.7,
-          "pinnacleProb": 0.3466
-        },
-        {
-          "market": "X",
-          "best": 3.27,
-          "pinnacleProb": 0.283
-        },
-        {
-          "market": "2",
-          "best": 2.48,
-          "pinnacleProb": 0.3704
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": 0.5
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": 0.5
-        }
-      ]
-    },
-    {
-      "matchId": "564784",
-      "comp": "PD",
-      "kickoff": "2026-12-12T15:15:00Z",
-      "home": "Villarreal",
-      "away": "Rayo Vallecano",
-      "markets": [
-        {
-          "market": "1",
-          "best": 1.59,
-          "pinnacleProb": 0.5961
-        },
-        {
-          "market": "X",
-          "best": 4.15,
-          "pinnacleProb": 0.219
-        },
-        {
-          "market": "2",
-          "best": 4.8,
-          "pinnacleProb": 0.185
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "564779",
-      "comp": "PD",
-      "kickoff": "2026-12-12T17:30:00Z",
-      "home": "Málaga",
-      "away": "Barça",
-      "markets": [
-        {
-          "market": "1",
-          "best": 14.75,
-          "pinnacleProb": 0.0579
-        },
-        {
-          "market": "X",
-          "best": 11,
-          "pinnacleProb": 0.0832
-        },
-        {
-          "market": "2",
-          "best": 1.09,
-          "pinnacleProb": 0.859
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "564785",
-      "comp": "PD",
-      "kickoff": "2026-12-12T20:00:00Z",
-      "home": "Real Betis",
-      "away": "Santander",
-      "markets": [
-        {
-          "market": "1",
-          "best": 1.43,
-          "pinnacleProb": 0.644
-        },
-        {
-          "market": "X",
-          "best": 5.1,
-          "pinnacleProb": 0.1865
-        },
-        {
-          "market": "2",
-          "best": 5.4,
-          "pinnacleProb": 0.1695
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "564787",
-      "comp": "PD",
-      "kickoff": "2026-12-13T13:00:00Z",
-      "home": "Atleti",
-      "away": "Valencia",
-      "markets": [
-        {
-          "market": "1",
-          "best": 1.25,
-          "pinnacleProb": 0.7244
-        },
-        {
-          "market": "X",
-          "best": 5.75,
-          "pinnacleProb": 0.1717
-        },
-        {
-          "market": "2",
-          "best": 9.25,
-          "pinnacleProb": 0.1038
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "564781",
-      "comp": "PD",
-      "kickoff": "2026-12-13T15:15:00Z",
-      "home": "Deportivo",
-      "away": "Athletic",
-      "markets": [
-        {
-          "market": "1",
-          "best": 3.25,
-          "pinnacleProb": 0.2845
-        },
-        {
-          "market": "X",
-          "best": 3.33,
-          "pinnacleProb": 0.2764
-        },
-        {
-          "market": "2",
-          "best": 2.12,
-          "pinnacleProb": 0.439
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": 0.491
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": 0.509
-        }
-      ]
-    },
-    {
-      "matchId": "564786",
-      "comp": "PD",
-      "kickoff": "2026-12-13T17:30:00Z",
-      "home": "Real Sociedad",
-      "away": "Getafe",
-      "markets": [
-        {
-          "market": "1",
-          "best": 1.5,
-          "pinnacleProb": 0.6185
-        },
-        {
-          "market": "X",
-          "best": 4.2,
-          "pinnacleProb": 0.2213
-        },
-        {
-          "market": "2",
-          "best": 5.75,
-          "pinnacleProb": 0.1603
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "564780",
-      "comp": "PD",
-      "kickoff": "2026-12-13T20:00:00Z",
-      "home": "Real Madrid",
-      "away": "Osasuna",
-      "markets": [
-        {
-          "market": "1",
-          "best": 1.1,
-          "pinnacleProb": 0.8599
-        },
-        {
-          "market": "X",
-          "best": 10,
-          "pinnacleProb": 0.0896
-        },
-        {
-          "market": "2",
-          "best": 15,
-          "pinnacleProb": 0.0505
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "558494",
+      "matchId": "558482",
       "comp": "SA",
-      "kickoff": "2026-12-12T14:00:00Z",
-      "home": "Cagliari",
-      "away": "Venezia FC",
+      "kickoff": "2026-12-18T17:30:00Z",
+      "home": "Frosinone",
+      "away": "Lazio",
       "markets": [
         {
           "market": "1",
-          "best": 2.82,
-          "pinnacleProb": 0.3268
+          "best": 3.08,
+          "pinnacleProb": 0.2985
         },
         {
           "market": "X",
-          "best": 3.1,
-          "pinnacleProb": 0.3014
+          "best": 3.95,
+          "pinnacleProb": 0.2453
         },
         {
           "market": "2",
-          "best": 2.48,
-          "pinnacleProb": 0.3718
+          "best": 2.07,
+          "pinnacleProb": 0.4562
         },
         {
           "market": "O2.5",
@@ -308,366 +36,94 @@
       ]
     },
     {
-      "matchId": "558492",
+      "matchId": "558486",
       "comp": "SA",
-      "kickoff": "2026-12-12T17:00:00Z",
+      "kickoff": "2026-12-18T19:45:00Z",
       "home": "Lecce",
-      "away": "Sassuolo",
+      "away": "Inter",
       "markets": [
         {
           "market": "1",
-          "best": 2.62,
-          "pinnacleProb": 0.3569
+          "best": 9,
+          "pinnacleProb": 0.0938
         },
         {
           "market": "X",
-          "best": 3.35,
-          "pinnacleProb": 0.2782
+          "best": 6.3,
+          "pinnacleProb": 0.1548
         },
         {
           "market": "2",
-          "best": 2.5,
-          "pinnacleProb": 0.3649
+          "best": 1.27,
+          "pinnacleProb": 0.7513
         },
         {
           "market": "O2.5",
           "best": null,
-          "pinnacleProb": 0.5256
+          "pinnacleProb": null
         },
         {
           "market": "U2.5",
           "best": null,
-          "pinnacleProb": 0.4744
+          "pinnacleProb": null
         }
       ]
     },
     {
-      "matchId": "558490",
+      "matchId": "558480",
       "comp": "SA",
-      "kickoff": "2026-12-12T19:45:00Z",
-      "home": "Como 1907",
-      "away": "Bologna",
-      "markets": [
-        {
-          "market": "1",
-          "best": 1.52,
-          "pinnacleProb": 0.5959
-        },
-        {
-          "market": "X",
-          "best": 4,
-          "pinnacleProb": 0.2402
-        },
-        {
-          "market": "2",
-          "best": 5.75,
-          "pinnacleProb": 0.1639
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "558498",
-      "comp": "SA",
-      "kickoff": "2026-12-13T11:30:00Z",
-      "home": "Lazio",
-      "away": "Roma",
-      "markets": [
-        {
-          "market": "1",
-          "best": 3.42,
-          "pinnacleProb": 0.2662
-        },
-        {
-          "market": "X",
-          "best": 3.53,
-          "pinnacleProb": 0.2633
-        },
-        {
-          "market": "2",
-          "best": 1.98,
-          "pinnacleProb": 0.4704
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "558495",
-      "comp": "SA",
-      "kickoff": "2026-12-13T14:00:00Z",
-      "home": "Inter",
-      "away": "Torino",
-      "markets": [
-        {
-          "market": "1",
-          "best": 1.18,
-          "pinnacleProb": 0.7711
-        },
-        {
-          "market": "X",
-          "best": 7.25,
-          "pinnacleProb": 0.1381
-        },
-        {
-          "market": "2",
-          "best": 11.25,
-          "pinnacleProb": 0.0908
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "558493",
-      "comp": "SA",
-      "kickoff": "2026-12-13T17:00:00Z",
-      "home": "Parma",
-      "away": "Fiorentina",
-      "markets": [
-        {
-          "market": "1",
-          "best": 5.4,
-          "pinnacleProb": 0.169
-        },
-        {
-          "market": "X",
-          "best": 4.1,
-          "pinnacleProb": 0.2277
-        },
-        {
-          "market": "2",
-          "best": 1.54,
-          "pinnacleProb": 0.6033
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "558489",
-      "comp": "SA",
-      "kickoff": "2026-12-13T19:45:00Z",
-      "home": "Napoli",
-      "away": "Milan",
-      "markets": [
-        {
-          "market": "1",
-          "best": 2.23,
-          "pinnacleProb": 0.4128
-        },
-        {
-          "market": "X",
-          "best": 3.35,
-          "pinnacleProb": 0.2812
-        },
-        {
-          "market": "2",
-          "best": 3.02,
-          "pinnacleProb": 0.306
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": 0.5167
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": 0.4833
-        }
-      ]
-    },
-    {
-      "matchId": "560686",
-      "comp": "PL",
-      "kickoff": "2026-12-12T15:00:00Z",
-      "home": "Ipswich Town",
-      "away": "Newcastle",
-      "markets": [
-        {
-          "market": "1",
-          "best": 3.45,
-          "pinnacleProb": 0.2562
-        },
-        {
-          "market": "X",
-          "best": 3.5,
-          "pinnacleProb": 0.2713
-        },
-        {
-          "market": "2",
-          "best": 1.94,
-          "pinnacleProb": 0.4725
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "560690",
-      "comp": "PL",
-      "kickoff": "2026-12-12T15:00:00Z",
-      "home": "Liverpool",
-      "away": "Leeds United",
+      "kickoff": "2026-12-19T14:00:00Z",
+      "home": "Sassuolo",
+      "away": "Parma",
       "markets": [
         {
           "market": "1",
           "best": 1.85,
-          "pinnacleProb": 0.4823
+          "pinnacleProb": 0.5049
         },
         {
           "market": "X",
-          "best": 3.65,
-          "pinnacleProb": 0.2585
+          "best": 3.53,
+          "pinnacleProb": 0.2599
         },
         {
           "market": "2",
-          "best": 3.65,
-          "pinnacleProb": 0.2592
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "560691",
-      "comp": "PL",
-      "kickoff": "2026-12-12T15:00:00Z",
-      "home": "Fulham",
-      "away": "Brentford",
-      "markets": [
-        {
-          "market": "1",
-          "best": 3.05,
-          "pinnacleProb": 0.2982
-        },
-        {
-          "market": "X",
-          "best": 3.43,
-          "pinnacleProb": 0.2769
-        },
-        {
-          "market": "2",
-          "best": 2.12,
-          "pinnacleProb": 0.425
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "560689",
-      "comp": "PL",
-      "kickoff": "2026-12-12T17:30:00Z",
-      "home": "Man City",
-      "away": "Chelsea",
-      "markets": [
-        {
-          "market": "1",
-          "best": 1.58,
-          "pinnacleProb": 0.587
-        },
-        {
-          "market": "X",
-          "best": 4.35,
-          "pinnacleProb": 0.2133
-        },
-        {
-          "market": "2",
-          "best": 4.45,
-          "pinnacleProb": 0.1997
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "560688",
-      "comp": "PL",
-      "kickoff": "2026-12-13T14:00:00Z",
-      "home": "Arsenal",
-      "away": "Bournemouth",
-      "markets": [
-        {
-          "market": "1",
-          "best": 1.52,
-          "pinnacleProb": 0.5875
-        },
-        {
-          "market": "X",
-          "best": 4.1,
+          "best": 3.88,
           "pinnacleProb": 0.2353
         },
         {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "558479",
+      "comp": "SA",
+      "kickoff": "2026-12-19T17:00:00Z",
+      "home": "Milan",
+      "away": "Como 1907",
+      "markets": [
+        {
+          "market": "1",
+          "best": 2.45,
+          "pinnacleProb": 0.3694
+        },
+        {
+          "market": "X",
+          "best": 3.45,
+          "pinnacleProb": 0.2721
+        },
+        {
           "market": "2",
-          "best": 5.4,
-          "pinnacleProb": 0.1772
+          "best": 2.63,
+          "pinnacleProb": 0.3585
         },
         {
           "market": "O2.5",
@@ -682,128 +138,26 @@
       ]
     },
     {
-      "matchId": "560682",
-      "comp": "PL",
-      "kickoff": "2026-12-13T14:00:00Z",
-      "home": "Sunderland",
-      "away": "Nottingham",
+      "matchId": "558481",
+      "comp": "SA",
+      "kickoff": "2026-12-19T19:45:00Z",
+      "home": "Roma",
+      "away": "Juventus",
       "markets": [
         {
           "market": "1",
-          "best": 3.65,
-          "pinnacleProb": 0.251
+          "best": 1.89,
+          "pinnacleProb": 0.4916
         },
         {
           "market": "X",
-          "best": 3.07,
-          "pinnacleProb": 0.3046
+          "best": 3.55,
+          "pinnacleProb": 0.2698
         },
         {
           "market": "2",
-          "best": 2.05,
-          "pinnacleProb": 0.4444
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "560685",
-      "comp": "PL",
-      "kickoff": "2026-12-13T14:00:00Z",
-      "home": "Brighton Hove",
-      "away": "Everton",
-      "markets": [
-        {
-          "market": "1",
-          "best": 1.63,
-          "pinnacleProb": 0.5686
-        },
-        {
-          "market": "X",
-          "best": 3.9,
-          "pinnacleProb": 0.2341
-        },
-        {
-          "market": "2",
-          "best": 4.55,
-          "pinnacleProb": 0.1973
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "560687",
-      "comp": "PL",
-      "kickoff": "2026-12-13T16:30:00Z",
-      "home": "Coventry City",
-      "away": "Aston Villa",
-      "markets": [
-        {
-          "market": "1",
-          "best": 3.5,
-          "pinnacleProb": 0.2408
-        },
-        {
-          "market": "X",
-          "best": 3.6,
-          "pinnacleProb": 0.2751
-        },
-        {
-          "market": "2",
-          "best": 1.92,
-          "pinnacleProb": 0.4841
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "560683",
-      "comp": "PL",
-      "kickoff": "2026-12-13T19:00:00Z",
-      "home": "Crystal Palace",
-      "away": "Man United",
-      "markets": [
-        {
-          "market": "1",
-          "best": 3.02,
-          "pinnacleProb": 0.3118
-        },
-        {
-          "market": "X",
           "best": 3.7,
-          "pinnacleProb": 0.2474
-        },
-        {
-          "market": "2",
-          "best": 2.05,
-          "pinnacleProb": 0.4408
+          "pinnacleProb": 0.2386
         },
         {
           "market": "O2.5",
@@ -818,604 +172,26 @@
       ]
     },
     {
-      "matchId": "558804",
-      "comp": "DED",
-      "kickoff": "2026-12-12T15:30:00Z",
-      "home": "Utrecht",
-      "away": "Sittard",
+      "matchId": "558484",
+      "comp": "SA",
+      "kickoff": "2026-12-20T11:30:00Z",
+      "home": "Fiorentina",
+      "away": "Bologna",
       "markets": [
         {
           "market": "1",
-          "best": 1.61,
-          "pinnacleProb": 0.5762
-        },
-        {
-          "market": "X",
-          "best": 3.85,
-          "pinnacleProb": 0.2254
-        },
-        {
-          "market": "2",
-          "best": 4.25,
-          "pinnacleProb": 0.1984
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "558809",
-      "comp": "DED",
-      "kickoff": "2026-12-12T17:45:00Z",
-      "home": "Heerenveen",
-      "away": "Go Ahead",
-      "markets": [
-        {
-          "market": "1",
-          "best": 1.56,
-          "pinnacleProb": 0.5874
-        },
-        {
-          "market": "X",
-          "best": 4.1,
-          "pinnacleProb": 0.2131
-        },
-        {
-          "market": "2",
-          "best": 4.3,
-          "pinnacleProb": 0.1995
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "558802",
-      "comp": "DED",
-      "kickoff": "2026-12-12T20:00:00Z",
-      "home": "Zwolle",
-      "away": "Excelsior",
-      "markets": [
-        {
-          "market": "1",
-          "best": 2.15,
-          "pinnacleProb": 0.4407
-        },
-        {
-          "market": "X",
-          "best": 3.35,
-          "pinnacleProb": 0.2659
-        },
-        {
-          "market": "2",
-          "best": 2.85,
-          "pinnacleProb": 0.2934
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "558805",
-      "comp": "DED",
-      "kickoff": "2026-12-13T11:15:00Z",
-      "home": "PSV",
-      "away": "Telstar",
-      "markets": [
-        {
-          "market": "1",
-          "best": 1.07,
-          "pinnacleProb": 0.8589
-        },
-        {
-          "market": "X",
-          "best": 8.75,
-          "pinnacleProb": 0.0835
-        },
-        {
-          "market": "2",
-          "best": 14.75,
-          "pinnacleProb": 0.0575
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "558806",
-      "comp": "DED",
-      "kickoff": "2026-12-13T13:30:00Z",
-      "home": "Willem II",
-      "away": "Den Haag",
-      "markets": [
-        {
-          "market": "1",
-          "best": 2.58,
-          "pinnacleProb": 0.355
-        },
-        {
-          "market": "X",
-          "best": 3.4,
-          "pinnacleProb": 0.266
-        },
-        {
-          "market": "2",
-          "best": 2.28,
-          "pinnacleProb": 0.379
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "558803",
-      "comp": "DED",
-      "kickoff": "2026-12-13T13:30:00Z",
-      "home": "Groningen",
-      "away": "Feyenoord",
-      "markets": [
-        {
-          "market": "1",
-          "best": 3.13,
-          "pinnacleProb": 0.2888
-        },
-        {
-          "market": "X",
-          "best": 3.73,
-          "pinnacleProb": 0.2274
-        },
-        {
-          "market": "2",
-          "best": 1.88,
-          "pinnacleProb": 0.4838
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "558807",
-      "comp": "DED",
-      "kickoff": "2026-12-13T15:45:00Z",
-      "home": "AZ",
-      "away": "NEC",
-      "markets": [
-        {
-          "market": "1",
-          "best": 1.53,
-          "pinnacleProb": 0.5766
-        },
-        {
-          "market": "X",
-          "best": 4.3,
-          "pinnacleProb": 0.2148
-        },
-        {
-          "market": "2",
-          "best": 4.25,
-          "pinnacleProb": 0.2086
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "558801",
-      "comp": "DED",
-      "kickoff": "2026-12-13T19:00:00Z",
-      "home": "Ajax",
-      "away": "Cambuur",
-      "markets": [
-        {
-          "market": "1",
-          "best": 1.3,
-          "pinnacleProb": 0.7079
-        },
-        {
-          "market": "X",
-          "best": 5.4,
-          "pinnacleProb": 0.1567
-        },
-        {
-          "market": "2",
-          "best": 6.25,
-          "pinnacleProb": 0.1355
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "567380",
-      "comp": "PPL",
-      "kickoff": "2026-12-12T15:30:00Z",
-      "home": "Estoril Praia",
-      "away": "Santa Clara",
-      "markets": [
-        {
-          "market": "1",
-          "best": 2.82,
-          "pinnacleProb": 0.322
-        },
-        {
-          "market": "X",
-          "best": 3.17,
-          "pinnacleProb": 0.2963
-        },
-        {
-          "market": "2",
-          "best": 2.33,
-          "pinnacleProb": 0.3818
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "567374",
-      "comp": "PPL",
-      "kickoff": "2026-12-12T18:00:00Z",
-      "home": "Marítimo",
-      "away": "Rio Ave",
-      "markets": [
-        {
-          "market": "1",
-          "best": 1.96,
-          "pinnacleProb": 0.4731
+          "best": 2.2,
+          "pinnacleProb": 0.4235
         },
         {
           "market": "X",
           "best": 3.3,
-          "pinnacleProb": 0.2742
+          "pinnacleProb": 0.2852
         },
         {
           "market": "2",
-          "best": 3.48,
-          "pinnacleProb": 0.2527
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": 0.4794
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": 0.5206
-        }
-      ]
-    },
-    {
-      "matchId": "567376",
-      "comp": "PPL",
-      "kickoff": "2026-12-12T20:30:00Z",
-      "home": "Gil Vicente",
-      "away": "Sporting CP",
-      "markets": [
-        {
-          "market": "1",
-          "best": 4.5,
-          "pinnacleProb": 0.2065
-        },
-        {
-          "market": "X",
-          "best": 3.9,
-          "pinnacleProb": 0.2405
-        },
-        {
-          "market": "2",
-          "best": 1.65,
-          "pinnacleProb": 0.553
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": 0.5065
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": 0.4935
-        }
-      ]
-    },
-    {
-      "matchId": "567377",
-      "comp": "PPL",
-      "kickoff": "2026-12-13T15:30:00Z",
-      "home": "Casa Pia",
-      "away": "CD Nacional",
-      "markets": [
-        {
-          "market": "1",
-          "best": 2.15,
-          "pinnacleProb": 0.4119
-        },
-        {
-          "market": "X",
-          "best": 3.17,
-          "pinnacleProb": 0.3103
-        },
-        {
-          "market": "2",
-          "best": 3.15,
-          "pinnacleProb": 0.2778
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "567379",
-      "comp": "PPL",
-      "kickoff": "2026-12-13T15:30:00Z",
-      "home": "Moreirense",
-      "away": "Famalicão",
-      "markets": [
-        {
-          "market": "1",
-          "best": 3.18,
-          "pinnacleProb": 0.2826
-        },
-        {
-          "market": "X",
-          "best": 3,
-          "pinnacleProb": 0.3143
-        },
-        {
-          "market": "2",
-          "best": 2.2,
-          "pinnacleProb": 0.4031
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "567378",
-      "comp": "PPL",
-      "kickoff": "2026-12-13T18:00:00Z",
-      "home": "Vitória SC",
-      "away": "Alverca",
-      "markets": [
-        {
-          "market": "1",
-          "best": 1.92,
-          "pinnacleProb": 0.493
-        },
-        {
-          "market": "X",
-          "best": 3.33,
-          "pinnacleProb": 0.268
-        },
-        {
-          "market": "2",
-          "best": 3.58,
-          "pinnacleProb": 0.239
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": 0.4856
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": 0.5144
-        }
-      ]
-    },
-    {
-      "matchId": "567382",
-      "comp": "PPL",
-      "kickoff": "2026-12-13T20:30:00Z",
-      "home": "Porto",
-      "away": "Amadora",
-      "markets": [
-        {
-          "market": "1",
-          "best": 1.12,
-          "pinnacleProb": 0.8269
-        },
-        {
-          "market": "X",
-          "best": 7,
-          "pinnacleProb": 0.1117
-        },
-        {
-          "market": "2",
-          "best": 15,
-          "pinnacleProb": 0.0614
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "559596",
-      "comp": "FL1",
-      "kickoff": "2026-12-12T16:15:00Z",
-      "home": "PSG",
-      "away": "Paris FC",
-      "markets": [
-        {
-          "market": "1",
-          "best": 6.1,
-          "pinnacleProb": 0.3133
-        },
-        {
-          "market": "X",
-          "best": 5.25,
-          "pinnacleProb": 0.3733
-        },
-        {
-          "market": "2",
-          "best": 6.1,
-          "pinnacleProb": 0.3133
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "559598",
-      "comp": "FL1",
-      "kickoff": "2026-12-12T19:45:00Z",
-      "home": "Brest",
-      "away": "Troyes",
-      "markets": [
-        {
-          "market": "1",
-          "best": 1.71,
-          "pinnacleProb": 0.5468
-        },
-        {
-          "market": "X",
-          "best": 3.75,
-          "pinnacleProb": 0.2438
-        },
-        {
-          "market": "2",
-          "best": 4.35,
-          "pinnacleProb": 0.2095
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": 0.5296
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": 0.4704
-        }
-      ]
-    },
-    {
-      "matchId": "559599",
-      "comp": "FL1",
-      "kickoff": "2026-12-12T19:45:00Z",
-      "home": "Le Havre",
-      "away": "Le Mans",
-      "markets": [
-        {
-          "market": "1",
-          "best": 2.73,
-          "pinnacleProb": 0.343
-        },
-        {
-          "market": "X",
-          "best": 3.28,
-          "pinnacleProb": 0.2906
-        },
-        {
-          "market": "2",
-          "best": 2.45,
-          "pinnacleProb": 0.3663
+          "best": 3.1,
+          "pinnacleProb": 0.2912
         },
         {
           "market": "O2.5",
@@ -1430,26 +206,26 @@
       ]
     },
     {
-      "matchId": "559595",
-      "comp": "FL1",
-      "kickoff": "2026-12-12T19:45:00Z",
-      "home": "Nice",
-      "away": "RC Lens",
+      "matchId": "558488",
+      "comp": "SA",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "home": "Venezia FC",
+      "away": "Monza",
       "markets": [
         {
           "market": "1",
-          "best": 2.27,
-          "pinnacleProb": 0.4063
+          "best": 2.17,
+          "pinnacleProb": 0.4148
         },
         {
           "market": "X",
-          "best": 3.6,
-          "pinnacleProb": 0.2611
+          "best": 3.28,
+          "pinnacleProb": 0.2847
         },
         {
           "market": "2",
-          "best": 2.9,
-          "pinnacleProb": 0.3326
+          "best": 3,
+          "pinnacleProb": 0.3005
         },
         {
           "market": "O2.5",
@@ -1464,60 +240,978 @@
       ]
     },
     {
-      "matchId": "559597",
-      "comp": "FL1",
-      "kickoff": "2026-12-12T19:45:00Z",
-      "home": "Angers SCO",
-      "away": "Strasbourg",
+      "matchId": "558487",
+      "comp": "SA",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "home": "Torino",
+      "away": "Cagliari",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.94,
+          "pinnacleProb": 0.4796
+        },
+        {
+          "market": "X",
+          "best": 3.18,
+          "pinnacleProb": 0.2972
+        },
+        {
+          "market": "2",
+          "best": 3.8,
+          "pinnacleProb": 0.2232
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "558485",
+      "comp": "SA",
+      "kickoff": "2026-12-20T17:00:00Z",
+      "home": "Genoa",
+      "away": "Udinese",
+      "markets": [
+        {
+          "market": "1",
+          "best": 2.2,
+          "pinnacleProb": 0.4152
+        },
+        {
+          "market": "X",
+          "best": 3.05,
+          "pinnacleProb": 0.3165
+        },
+        {
+          "market": "2",
+          "best": 3.25,
+          "pinnacleProb": 0.2684
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "558483",
+      "comp": "SA",
+      "kickoff": "2026-12-20T19:45:00Z",
+      "home": "Atalanta",
+      "away": "Napoli",
+      "markets": [
+        {
+          "market": "1",
+          "best": 2.5,
+          "pinnacleProb": 0.3789
+        },
+        {
+          "market": "X",
+          "best": 3.7,
+          "pinnacleProb": 0.2437
+        },
+        {
+          "market": "2",
+          "best": 2.35,
+          "pinnacleProb": 0.3774
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "558794",
+      "comp": "DED",
+      "kickoff": "2026-12-18T19:00:00Z",
+      "home": "Telstar",
+      "away": "Willem II",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.57,
+          "pinnacleProb": 0.5829
+        },
+        {
+          "market": "X",
+          "best": 3.95,
+          "pinnacleProb": 0.2332
+        },
+        {
+          "market": "2",
+          "best": 4.7,
+          "pinnacleProb": 0.184
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "558800",
+      "comp": "DED",
+      "kickoff": "2026-12-19T15:30:00Z",
+      "home": "Excelsior",
+      "away": "AZ",
       "markets": [
         {
           "market": "1",
           "best": 3.78,
-          "pinnacleProb": 0.2491
+          "pinnacleProb": 0.2327
         },
         {
           "market": "X",
-          "best": 3.78,
-          "pinnacleProb": 0.2564
+          "best": 3.75,
+          "pinnacleProb": 0.2356
+        },
+        {
+          "market": "2",
+          "best": 1.7,
+          "pinnacleProb": 0.5317
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "558793",
+      "comp": "DED",
+      "kickoff": "2026-12-19T17:45:00Z",
+      "home": "Sittard",
+      "away": "Sparta",
+      "markets": [
+        {
+          "market": "1",
+          "best": 2.52,
+          "pinnacleProb": 0.3645
+        },
+        {
+          "market": "X",
+          "best": 3.4,
+          "pinnacleProb": 0.2595
+        },
+        {
+          "market": "2",
+          "best": 2.33,
+          "pinnacleProb": 0.376
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "558799",
+      "comp": "DED",
+      "kickoff": "2026-12-19T20:00:00Z",
+      "home": "Utrecht",
+      "away": "Heerenveen",
+      "markets": [
+        {
+          "market": "1",
+          "best": 2.85,
+          "pinnacleProb": 0.317
+        },
+        {
+          "market": "X",
+          "best": 3.63,
+          "pinnacleProb": 0.2472
+        },
+        {
+          "market": "2",
+          "best": 2.03,
+          "pinnacleProb": 0.4357
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "558798",
+      "comp": "DED",
+      "kickoff": "2026-12-20T11:15:00Z",
+      "home": "NEC",
+      "away": "Den Haag",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.38,
+          "pinnacleProb": 0.6497
+        },
+        {
+          "market": "X",
+          "best": 4.6,
+          "pinnacleProb": 0.1932
+        },
+        {
+          "market": "2",
+          "best": 5.4,
+          "pinnacleProb": 0.1571
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "558792",
+      "comp": "DED",
+      "kickoff": "2026-12-20T13:30:00Z",
+      "home": "Cambuur",
+      "away": "Groningen",
+      "markets": [
+        {
+          "market": "1",
+          "best": 2.47,
+          "pinnacleProb": 0.3644
+        },
+        {
+          "market": "X",
+          "best": 3.6,
+          "pinnacleProb": 0.2506
+        },
+        {
+          "market": "2",
+          "best": 2.23,
+          "pinnacleProb": 0.385
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "558797",
+      "comp": "DED",
+      "kickoff": "2026-12-20T13:30:00Z",
+      "home": "Feyenoord",
+      "away": "Twente",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.96,
+          "pinnacleProb": 0.4413
+        },
+        {
+          "market": "X",
+          "best": 3.73,
+          "pinnacleProb": 0.2377
+        },
+        {
+          "market": "2",
+          "best": 2.83,
+          "pinnacleProb": 0.321
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "558796",
+      "comp": "DED",
+      "kickoff": "2026-12-20T15:45:00Z",
+      "home": "Go Ahead",
+      "away": "Ajax",
+      "markets": [
+        {
+          "market": "1",
+          "best": 4.35,
+          "pinnacleProb": 0.2013
+        },
+        {
+          "market": "X",
+          "best": 4.25,
+          "pinnacleProb": 0.2084
+        },
+        {
+          "market": "2",
+          "best": 1.5,
+          "pinnacleProb": 0.5903
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "558795",
+      "comp": "DED",
+      "kickoff": "2026-12-20T19:00:00Z",
+      "home": "PSV",
+      "away": "Zwolle",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.09,
+          "pinnacleProb": 0.8499
+        },
+        {
+          "market": "X",
+          "best": 8,
+          "pinnacleProb": 0.0903
+        },
+        {
+          "market": "2",
+          "best": 13,
+          "pinnacleProb": 0.0598
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "560695",
+      "comp": "PL",
+      "kickoff": "2026-12-19T12:30:00Z",
+      "home": "Brentford",
+      "away": "Newcastle",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.89,
+          "pinnacleProb": 0.4869
+        },
+        {
+          "market": "X",
+          "best": 3.75,
+          "pinnacleProb": 0.2497
+        },
+        {
+          "market": "2",
+          "best": 3.53,
+          "pinnacleProb": 0.2633
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "560698",
+      "comp": "PL",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "home": "Bournemouth",
+      "away": "Coventry City",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.36,
+          "pinnacleProb": 0.6886
+        },
+        {
+          "market": "X",
+          "best": 5,
+          "pinnacleProb": 0.1924
+        },
+        {
+          "market": "2",
+          "best": 6.9,
+          "pinnacleProb": 0.119
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "560696",
+      "comp": "PL",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "home": "Man City",
+      "away": "Hull City",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.22,
+          "pinnacleProb": 0.7711
+        },
+        {
+          "market": "X",
+          "best": 6.75,
+          "pinnacleProb": 0.1344
+        },
+        {
+          "market": "2",
+          "best": 9.5,
+          "pinnacleProb": 0.0944
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "560692",
+      "comp": "PL",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "home": "Leeds United",
+      "away": "Fulham",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.75,
+          "pinnacleProb": 0.5286
+        },
+        {
+          "market": "X",
+          "best": 3.6,
+          "pinnacleProb": 0.2559
+        },
+        {
+          "market": "2",
+          "best": 4.35,
+          "pinnacleProb": 0.2155
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": 0.4744
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": 0.5256
+        }
+      ]
+    },
+    {
+      "matchId": "560700",
+      "comp": "PL",
+      "kickoff": "2026-12-19T17:30:00Z",
+      "home": "Liverpool",
+      "away": "Tottenham",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.78,
+          "pinnacleProb": 0.5145
+        },
+        {
+          "market": "X",
+          "best": 3.83,
+          "pinnacleProb": 0.2455
+        },
+        {
+          "market": "2",
+          "best": 3.93,
+          "pinnacleProb": 0.24
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "560693",
+      "comp": "PL",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "home": "Brighton Hove",
+      "away": "Ipswich Town",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.29,
+          "pinnacleProb": 0.7311
+        },
+        {
+          "market": "X",
+          "best": 5.4,
+          "pinnacleProb": 0.167
+        },
+        {
+          "market": "2",
+          "best": 8,
+          "pinnacleProb": 0.1019
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "560697",
+      "comp": "PL",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "markets": [
+        {
+          "market": "1",
+          "best": 2.22,
+          "pinnacleProb": 0.416
+        },
+        {
+          "market": "X",
+          "best": 3.25,
+          "pinnacleProb": 0.2801
+        },
+        {
+          "market": "2",
+          "best": 2.98,
+          "pinnacleProb": 0.3039
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": 0.4961
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": 0.5039
+        }
+      ]
+    },
+    {
+      "matchId": "560694",
+      "comp": "PL",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "home": "Nottingham",
+      "away": "Everton",
+      "markets": [
+        {
+          "market": "1",
+          "best": 2.05,
+          "pinnacleProb": 0.4445
+        },
+        {
+          "market": "X",
+          "best": 3.25,
+          "pinnacleProb": 0.2817
+        },
+        {
+          "market": "2",
+          "best": 3.3,
+          "pinnacleProb": 0.2738
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "560699",
+      "comp": "PL",
+      "kickoff": "2026-12-20T16:30:00Z",
+      "home": "Arsenal",
+      "away": "Man United",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.34,
+          "pinnacleProb": 0.7007
+        },
+        {
+          "market": "X",
+          "best": 5.1,
+          "pinnacleProb": 0.1736
+        },
+        {
+          "market": "2",
+          "best": 6.4,
+          "pinnacleProb": 0.1257
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "564797",
+      "comp": "PD",
+      "kickoff": "2026-12-19T13:00:00Z",
+      "home": "Sevilla FC",
+      "away": "Santander",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.51,
+          "pinnacleProb": 0.6163
+        },
+        {
+          "market": "X",
+          "best": 4.5,
+          "pinnacleProb": 0.1991
+        },
+        {
+          "market": "2",
+          "best": 5.1,
+          "pinnacleProb": 0.1846
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "564791",
+      "comp": "PD",
+      "kickoff": "2026-12-19T15:15:00Z",
+      "home": "Valencia",
+      "away": "Espanyol",
+      "markets": [
+        {
+          "market": "1",
+          "best": 2.12,
+          "pinnacleProb": 0.4405
+        },
+        {
+          "market": "X",
+          "best": 3.25,
+          "pinnacleProb": 0.285
+        },
+        {
+          "market": "2",
+          "best": 3.32,
+          "pinnacleProb": 0.2745
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "564792",
+      "comp": "PD",
+      "kickoff": "2026-12-19T17:30:00Z",
+      "home": "Osasuna",
+      "away": "Villarreal",
+      "markets": [
+        {
+          "market": "1",
+          "best": 3.05,
+          "pinnacleProb": 0.2996
+        },
+        {
+          "market": "X",
+          "best": 3.5,
+          "pinnacleProb": 0.2652
+        },
+        {
+          "market": "2",
+          "best": 2.15,
+          "pinnacleProb": 0.4352
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "564793",
+      "comp": "PD",
+      "kickoff": "2026-12-19T20:00:00Z",
+      "home": "Barça",
+      "away": "Real Sociedad",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.1,
+          "pinnacleProb": 0.8571
+        },
+        {
+          "market": "X",
+          "best": 10.5,
+          "pinnacleProb": 0.0887
+        },
+        {
+          "market": "2",
+          "best": 14.75,
+          "pinnacleProb": 0.0543
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "564795",
+      "comp": "PD",
+      "kickoff": "2026-12-20T13:00:00Z",
+      "home": "Rayo Vallecano",
+      "away": "Málaga",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.54,
+          "pinnacleProb": 0.6054
+        },
+        {
+          "market": "X",
+          "best": 4.1,
+          "pinnacleProb": 0.2201
+        },
+        {
+          "market": "2",
+          "best": 5,
+          "pinnacleProb": 0.1745
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "564794",
+      "comp": "PD",
+      "kickoff": "2026-12-20T15:15:00Z",
+      "home": "Celta",
+      "away": "Atleti",
+      "markets": [
+        {
+          "market": "1",
+          "best": 3.95,
+          "pinnacleProb": 0.2272
+        },
+        {
+          "market": "X",
+          "best": 3.45,
+          "pinnacleProb": 0.265
         },
         {
           "market": "2",
           "best": 1.82,
-          "pinnacleProb": 0.4945
+          "pinnacleProb": 0.5078
         },
         {
           "market": "O2.5",
           "best": null,
-          "pinnacleProb": null
+          "pinnacleProb": 0.491
         },
         {
           "market": "U2.5",
           "best": null,
-          "pinnacleProb": null
+          "pinnacleProb": 0.509
         }
       ]
     },
     {
-      "matchId": "559601",
-      "comp": "FL1",
-      "kickoff": "2026-12-13T14:00:00Z",
-      "home": "Lorient",
-      "away": "Lille",
+      "matchId": "564790",
+      "comp": "PD",
+      "kickoff": "2026-12-20T17:30:00Z",
+      "home": "Alavés",
+      "away": "Elche",
       "markets": [
         {
           "market": "1",
-          "best": 2.95,
-          "pinnacleProb": 0.3164
+          "best": 1.72,
+          "pinnacleProb": 0.5339
+        },
+        {
+          "market": "X",
+          "best": 3.55,
+          "pinnacleProb": 0.2626
+        },
+        {
+          "market": "2",
+          "best": 4.3,
+          "pinnacleProb": 0.2035
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": 0.509
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": 0.491
+        }
+      ]
+    },
+    {
+      "matchId": "564789",
+      "comp": "PD",
+      "kickoff": "2026-12-20T17:30:00Z",
+      "home": "Getafe",
+      "away": "Levante",
+      "markets": [
+        {
+          "market": "1",
+          "best": 2.3,
+          "pinnacleProb": 0.3887
         },
         {
           "market": "X",
           "best": 3.1,
-          "pinnacleProb": 0.3026
+          "pinnacleProb": 0.3085
         },
         {
           "market": "2",
-          "best": 2.4,
-          "pinnacleProb": 0.381
+          "best": 2.98,
+          "pinnacleProb": 0.3028
         },
         {
           "market": "O2.5",
@@ -1532,26 +1226,26 @@
       ]
     },
     {
-      "matchId": "559600",
-      "comp": "FL1",
-      "kickoff": "2026-12-13T16:15:00Z",
-      "home": "Stade Rennais",
-      "away": "Monaco",
+      "matchId": "564796",
+      "comp": "PD",
+      "kickoff": "2026-12-20T20:00:00Z",
+      "home": "Deportivo",
+      "away": "Real Madrid",
       "markets": [
         {
           "market": "1",
-          "best": 2.28,
-          "pinnacleProb": 0.4062
+          "best": 10,
+          "pinnacleProb": 0.0831
         },
         {
           "market": "X",
-          "best": 3.6,
-          "pinnacleProb": 0.2568
+          "best": 7,
+          "pinnacleProb": 0.1364
         },
         {
           "market": "2",
-          "best": 2.78,
-          "pinnacleProb": 0.337
+          "best": 1.18,
+          "pinnacleProb": 0.7805
         },
         {
           "market": "O2.5",
@@ -1566,26 +1260,162 @@
       ]
     },
     {
-      "matchId": "559594",
-      "comp": "FL1",
-      "kickoff": "2026-12-13T19:45:00Z",
-      "home": "Olympique Lyon",
-      "away": "Marseille",
+      "matchId": "567388",
+      "comp": "PPL",
+      "kickoff": "2026-12-19T18:00:00Z",
+      "home": "Alverca",
+      "away": "Gil Vicente",
       "markets": [
         {
           "market": "1",
-          "best": 2.13,
-          "pinnacleProb": 0.4409
+          "best": 2.42,
+          "pinnacleProb": 0.3614
         },
         {
           "market": "X",
-          "best": 3.6,
-          "pinnacleProb": 0.2755
+          "best": 3.15,
+          "pinnacleProb": 0.3038
         },
         {
           "market": "2",
-          "best": 3.1,
-          "pinnacleProb": 0.2836
+          "best": 2.72,
+          "pinnacleProb": 0.3348
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "567391",
+      "comp": "PPL",
+      "kickoff": "2026-12-19T20:30:00Z",
+      "home": "Arouca",
+      "away": "Casa Pia",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.79,
+          "pinnacleProb": 0.5097
+        },
+        {
+          "market": "X",
+          "best": 3.4,
+          "pinnacleProb": 0.2731
+        },
+        {
+          "market": "2",
+          "best": 4,
+          "pinnacleProb": 0.2171
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "567390",
+      "comp": "PPL",
+      "kickoff": "2026-12-20T15:30:00Z",
+      "home": "CD Nacional",
+      "away": "Moreirense",
+      "markets": [
+        {
+          "market": "1",
+          "best": 2.35,
+          "pinnacleProb": 0.3595
+        },
+        {
+          "market": "X",
+          "best": 3.05,
+          "pinnacleProb": 0.3095
+        },
+        {
+          "market": "2",
+          "best": 2.75,
+          "pinnacleProb": 0.3309
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "567386",
+      "comp": "PPL",
+      "kickoff": "2026-12-20T18:00:00Z",
+      "home": "Amadora",
+      "away": "Marítimo",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.82,
+          "pinnacleProb": 0.4906
+        },
+        {
+          "market": "X",
+          "best": 3.35,
+          "pinnacleProb": 0.2696
+        },
+        {
+          "market": "2",
+          "best": 3.7,
+          "pinnacleProb": 0.2397
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": 0.4921
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": 0.5079
+        }
+      ]
+    },
+    {
+      "matchId": "567389",
+      "comp": "PPL",
+      "kickoff": "2026-12-20T20:30:00Z",
+      "home": "Santa Clara",
+      "away": "Vitória SC",
+      "markets": [
+        {
+          "market": "1",
+          "best": 2.2,
+          "pinnacleProb": 0.3934
+        },
+        {
+          "market": "X",
+          "best": 3.2,
+          "pinnacleProb": 0.2942
+        },
+        {
+          "market": "2",
+          "best": 2.85,
+          "pinnacleProb": 0.3124
         },
         {
           "market": "O2.5",
