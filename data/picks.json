@@ -1501,7 +1501,47 @@
       "auto": "ufc-regle-figee",
       "rule": "ufc-v3-2026-11-08",
       "track": "ufc-temoin"
+    },
+    {
+      "id": "umy0dmsd30",
+      "publishedAt": "2026-12-23T16:58:27.735Z",
+      "sport": "mma",
+      "comp": "UFC",
+      "match": "Quillan Salkilld – Benoit Saint-Denis",
+      "market": "1",
+      "legs": null,
+      "label": "Quillan Salkilld gagne",
+      "kickoff": "2027-02-06T22:00:00Z",
+      "matchId": null,
+      "eventId": "041f81fb9129cc14bf131d1a4474681c",
+      "fighter": "Quillan Salkilld",
+      "teams": {
+        "home": {
+          "name": "Quillan Salkilld",
+          "crest": null
+        },
+        "away": {
+          "name": "Benoit Saint-Denis",
+          "crest": null
+        }
+      },
+      "stakePct": 0.01,
+      "modelProb": 0.7752,
+      "why": "Règle : tout combattant coté entre 1.01 et 1.3 est joué, sans exception ni sélection. Consensus à 1.29, pari pris à 1.32 (meilleure cote française) contre Benoit Saint-Denis.",
+      "caveat": "Aucun modèle derrière ce pari : il repose uniquement sur un biais favori-outsider observé dans le passé, non établi statistiquement. Un très gros favori perd tout de même environ une fois sur dix.",
+      "odds": {
+        "betclic": 1.28,
+        "unibet": 1.18,
+        "winamax": 1.32
+      },
+      "oddsTaken": 1.32,
+      "oddsClose": null,
+      "status": "pending",
+      "score": null,
+      "auto": "ufc-regle-figee",
+      "rule": "ufc-v3-2026-11-08",
+      "track": "ufc-temoin"
     }
   ],
-  "updatedAt": "2026-12-23T15:25:56.752Z"
+  "updatedAt": "2026-12-23T16:58:27.736Z"
 }

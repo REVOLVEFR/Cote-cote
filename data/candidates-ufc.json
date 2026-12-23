@@ -1,114 +1,6 @@
 {
-  "updatedAt": "2026-12-16T19:44:30.560Z",
+  "updatedAt": "2026-12-23T16:58:27.735Z",
   "candidates": [
-    {
-      "eventId": "827c86031be3d3944d169edebacfaad0",
-      "comp": "UFC",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "home": "Abdoul Abdouraguimov",
-      "away": "Andreeas Binder",
-      "fighter": "Abdoul Abdouraguimov",
-      "market": "1",
-      "consensus": 1.19,
-      "best": 1.19,
-      "source": "meilleure cote française"
-    },
-    {
-      "eventId": "353de0c34dce7e940a91db61f0af7e51",
-      "comp": "UFC",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "home": "Adam Niedzwiedz",
-      "away": "Dawid Kuczmarski",
-      "fighter": "Dawid Kuczmarski",
-      "market": "2",
-      "consensus": 1.43,
-      "best": 1.43,
-      "source": "consensus, aucune cote française"
-    },
-    {
-      "eventId": "2bb3f65eca24789d5e364c2ad650de30",
-      "comp": "UFC",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "home": "Hugo Deux",
-      "away": "Adam Soldaev",
-      "fighter": "Adam Soldaev",
-      "market": "2",
-      "consensus": 1.41,
-      "best": 1.41,
-      "source": "consensus, aucune cote française"
-    },
-    {
-      "eventId": "f8d29ade3d52ee1c0cf48810f2143ba7",
-      "comp": "UFC",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "home": "Oualy Tandia",
-      "away": "Alex Lohore",
-      "fighter": "Oualy Tandia",
-      "market": "1",
-      "consensus": 1.37,
-      "best": 1.37,
-      "source": "meilleure cote française"
-    },
-    {
-      "eventId": "0da7456f9ea7eeb2bfda051d083571a4",
-      "comp": "UFC",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "home": "Artur Szpilka",
-      "away": "Tefan Vojcak",
-      "fighter": "Tefan Vojcak",
-      "market": "2",
-      "consensus": 1.35,
-      "best": 1.35,
-      "source": "consensus, aucune cote française"
-    },
-    {
-      "eventId": "d446ded0e7fcc5949045bfe7523bdeb0",
-      "comp": "UFC",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "home": "Boris Mbarga Atangana",
-      "away": "Bryan Battle",
-      "fighter": "Boris Mbarga Atangana",
-      "market": "1",
-      "consensus": 1.37,
-      "best": 1.37,
-      "source": "meilleure cote française"
-    },
-    {
-      "eventId": "7d39b234b628dfa2dccfaac2ffe5ad2c",
-      "comp": "UFC",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "home": "Fabian Edwards",
-      "away": "Ilian Bouafia",
-      "fighter": "Fabian Edwards",
-      "market": "1",
-      "consensus": 1.32,
-      "best": 1.32,
-      "source": "meilleure cote française"
-    },
-    {
-      "eventId": "f2e60009d43c3aaf6da6c6ad46c42884",
-      "comp": "UFC",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "home": "Josef Stummer",
-      "away": "Patryk Kaczmarczyk",
-      "fighter": "Patryk Kaczmarczyk",
-      "market": "2",
-      "consensus": 1.21,
-      "best": 1.21,
-      "source": "consensus, aucune cote française"
-    },
-    {
-      "eventId": "f0edce718a38a5e23ab9e75e59813189",
-      "comp": "UFC",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "home": "Piotr Kuberski",
-      "away": "Pawel Pawlak",
-      "fighter": "Piotr Kuberski",
-      "market": "1",
-      "consensus": 1.46,
-      "best": 1.46,
-      "source": "consensus, aucune cote française"
-    },
     {
       "eventId": "c0d24eeb24d69c7f938f38f857924c72",
       "comp": "UFC",
@@ -153,7 +45,7 @@
       "away": "Benoit Saint-Denis",
       "fighter": "Quillan Salkilld",
       "market": "1",
-      "consensus": 1.31,
+      "consensus": 1.29,
       "best": 1.32,
       "source": "meilleure cote française"
     }
