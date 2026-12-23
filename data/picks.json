@@ -1418,7 +1418,8 @@
       "score": null,
       "auto": "ufc-regle-figee",
       "rule": "ufc-v3-2026-11-08",
-      "track": "ufc-temoin"
+      "track": "ufc-temoin",
+      "needsManual": true
     },
     {
       "id": "umxqjhd271",
@@ -1458,7 +1459,8 @@
       "score": null,
       "auto": "ufc-regle-figee",
       "rule": "ufc-v3-2026-11-08",
-      "track": "ufc-temoin"
+      "track": "ufc-temoin",
+      "needsManual": true
     },
     {
       "id": "umxqjhd282",
@@ -1501,5 +1503,5 @@
       "track": "ufc-temoin"
     }
   ],
-  "updatedAt": "2026-12-16T19:44:30.561Z"
+  "updatedAt": "2026-12-23T15:25:56.752Z"
 }
