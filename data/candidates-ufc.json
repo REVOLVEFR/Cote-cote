@@ -1,41 +1,17 @@
 {
-  "updatedAt": "2026-12-23T16:58:27.735Z",
+  "updatedAt": "2026-12-30T17:24:50.230Z",
   "candidates": [
     {
-      "eventId": "c0d24eeb24d69c7f938f38f857924c72",
+      "eventId": "0517fe2e3b1898d28c9fd1a6243a38d0",
       "comp": "UFC",
-      "kickoff": "2026-12-31T05:00:00Z",
-      "home": "Justin Gaethje",
-      "away": "Ilia Topuria",
-      "fighter": "Ilia Topuria",
+      "kickoff": "2027-01-17T01:00:00Z",
+      "home": "Daniel Rodriguez",
+      "away": "Roberto Soldic",
+      "fighter": "Roberto Soldic",
       "market": "2",
-      "consensus": 1.38,
-      "best": 1.38,
-      "source": "consensus, aucune cote française"
-    },
-    {
-      "eventId": "f270ef6ee2185e18fb06a519ce69ff22",
-      "comp": "UFC",
-      "kickoff": "2027-01-01T03:00:00Z",
-      "home": "Natalia Silva",
-      "away": "Alexa Grasso",
-      "fighter": "Natalia Silva",
-      "market": "1",
-      "consensus": 1.31,
-      "best": 1.31,
-      "source": "consensus, aucune cote française"
-    },
-    {
-      "eventId": "8488c2a34f7093513d463d4b2730572e",
-      "comp": "UFC",
-      "kickoff": "2027-01-01T03:00:00Z",
-      "home": "Khamzat Chimaev",
-      "away": "Paulo Henrique Costa",
-      "fighter": "Khamzat Chimaev",
-      "market": "1",
-      "consensus": 1.18,
-      "best": 1.18,
-      "source": "consensus, aucune cote française"
+      "consensus": 1.13,
+      "best": 1.09,
+      "source": "meilleure cote française"
     },
     {
       "eventId": "041f81fb9129cc14bf131d1a4474681c",
