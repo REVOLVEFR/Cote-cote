@@ -1,61 +1,61 @@
 {
-  "updatedAt": "2026-12-25T12:10:33.850Z",
+  "updatedAt": "2027-01-01T13:37:58.142Z",
   "fixtures": [
     {
-      "matchId": "560702",
+      "matchId": "560724",
       "comp": "PL",
-      "kickoff": "2026-12-26T12:30:00Z",
-      "home": "Aston Villa",
-      "away": "Leeds United",
+      "kickoff": "2027-01-01T20:00:00Z",
+      "home": "Leeds United",
+      "away": "Everton",
       "markets": [
         {
           "market": "1",
-          "best": 2.1,
-          "pinnacleProb": 0.4426
+          "best": 1.83,
+          "pinnacleProb": 0.5211
         },
         {
           "market": "X",
           "best": 3.5,
-          "pinnacleProb": 0.2715
+          "pinnacleProb": 0.2729
         },
         {
           "market": "2",
-          "best": 3.18,
-          "pinnacleProb": 0.2859
+          "best": 4.6,
+          "pinnacleProb": 0.206
         },
         {
           "market": "O2.5",
           "best": null,
-          "pinnacleProb": 0.5155
+          "pinnacleProb": null
         },
         {
           "market": "U2.5",
           "best": null,
-          "pinnacleProb": 0.4845
+          "pinnacleProb": null
         }
       ]
     },
     {
-      "matchId": "560709",
+      "matchId": "560730",
       "comp": "PL",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "home": "Tottenham",
-      "away": "Bournemouth",
+      "kickoff": "2027-01-02T12:30:00Z",
+      "home": "Brighton Hove",
+      "away": "Man United",
       "markets": [
         {
           "market": "1",
-          "best": 2.17,
-          "pinnacleProb": 0.4313
+          "best": 1.79,
+          "pinnacleProb": 0.5266
         },
         {
           "market": "X",
-          "best": 3.55,
-          "pinnacleProb": 0.2711
+          "best": 4,
+          "pinnacleProb": 0.2335
         },
         {
           "market": "2",
-          "best": 2.98,
-          "pinnacleProb": 0.2977
+          "best": 3.9,
+          "pinnacleProb": 0.2399
         },
         {
           "market": "O2.5",
@@ -70,26 +70,26 @@
       ]
     },
     {
-      "matchId": "560705",
+      "matchId": "560727",
       "comp": "PL",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "home": "Everton",
-      "away": "Sunderland",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "home": "Liverpool",
+      "away": "Coventry City",
       "markets": [
         {
           "market": "1",
-          "best": 1.84,
-          "pinnacleProb": 0.509
+          "best": 1.23,
+          "pinnacleProb": 0.7677
         },
         {
           "market": "X",
-          "best": 3.48,
-          "pinnacleProb": 0.2779
+          "best": 6.75,
+          "pinnacleProb": 0.1422
         },
         {
           "market": "2",
-          "best": 4.35,
-          "pinnacleProb": 0.213
+          "best": 10,
+          "pinnacleProb": 0.0901
         },
         {
           "market": "O2.5",
@@ -104,162 +104,26 @@
       ]
     },
     {
-      "matchId": "560711",
+      "matchId": "560723",
       "comp": "PL",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "home": "Ipswich Town",
-      "away": "Brentford",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "home": "Brentford",
+      "away": "Crystal Palace",
       "markets": [
         {
           "market": "1",
-          "best": 4.65,
-          "pinnacleProb": 0.2056
-        },
-        {
-          "market": "X",
-          "best": 4.2,
-          "pinnacleProb": 0.2226
-        },
-        {
-          "market": "2",
-          "best": 1.62,
-          "pinnacleProb": 0.5718
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "560708",
-      "comp": "PL",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "home": "Fulham",
-      "away": "Brighton Hove",
-      "markets": [
-        {
-          "market": "1",
-          "best": 3.95,
-          "pinnacleProb": 0.2313
-        },
-        {
-          "market": "X",
-          "best": 3.65,
-          "pinnacleProb": 0.2585
-        },
-        {
-          "market": "2",
-          "best": 1.82,
-          "pinnacleProb": 0.5102
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "560710",
-      "comp": "PL",
-      "kickoff": "2026-12-26T17:30:00Z",
-      "home": "Hull City",
-      "away": "Liverpool",
-      "markets": [
-        {
-          "market": "1",
-          "best": 5.4,
-          "pinnacleProb": 0.16
-        },
-        {
-          "market": "X",
-          "best": 4.5,
-          "pinnacleProb": 0.2083
-        },
-        {
-          "market": "2",
-          "best": 1.49,
-          "pinnacleProb": 0.6317
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "560707",
-      "comp": "PL",
-      "kickoff": "2026-12-26T20:00:00Z",
-      "home": "Newcastle",
-      "away": "Man City",
-      "markets": [
-        {
-          "market": "1",
-          "best": 3.7,
-          "pinnacleProb": 0.2521
-        },
-        {
-          "market": "X",
-          "best": 3.95,
-          "pinnacleProb": 0.2356
-        },
-        {
-          "market": "2",
-          "best": 1.82,
-          "pinnacleProb": 0.5123
-        },
-        {
-          "market": "O2.5",
-          "best": null,
-          "pinnacleProb": null
-        },
-        {
-          "market": "U2.5",
-          "best": null,
-          "pinnacleProb": null
-        }
-      ]
-    },
-    {
-      "matchId": "560706",
-      "comp": "PL",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "home": "Coventry City",
-      "away": "Chelsea",
-      "markets": [
-        {
-          "market": "1",
-          "best": 4.5,
-          "pinnacleProb": 0.2041
+          "best": 1.56,
+          "pinnacleProb": 0.5978
         },
         {
           "market": "X",
           "best": 4.3,
-          "pinnacleProb": 0.2199
+          "pinnacleProb": 0.2221
         },
         {
           "market": "2",
-          "best": 1.58,
-          "pinnacleProb": 0.576
+          "best": 5.1,
+          "pinnacleProb": 0.18
         },
         {
           "market": "O2.5",
@@ -274,26 +138,128 @@
       ]
     },
     {
-      "matchId": "560703",
+      "matchId": "560729",
       "comp": "PL",
-      "kickoff": "2026-12-27T16:30:00Z",
-      "home": "Man United",
-      "away": "Nottingham",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "home": "Nottingham",
+      "away": "Fulham",
       "markets": [
         {
           "market": "1",
-          "best": 1.96,
-          "pinnacleProb": 0.4679
+          "best": 1.84,
+          "pinnacleProb": 0.5145
+        },
+        {
+          "market": "X",
+          "best": 3.65,
+          "pinnacleProb": 0.2672
+        },
+        {
+          "market": "2",
+          "best": 4.05,
+          "pinnacleProb": 0.2183
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": 0.4859
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": 0.5141
+        }
+      ]
+    },
+    {
+      "matchId": "560725",
+      "comp": "PL",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "home": "Arsenal",
+      "away": "Ipswich Town",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.15,
+          "pinnacleProb": 0.8142
+        },
+        {
+          "market": "X",
+          "best": 8,
+          "pinnacleProb": 0.1221
+        },
+        {
+          "market": "2",
+          "best": 15,
+          "pinnacleProb": 0.0637
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "560726",
+      "comp": "PL",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "home": "Sunderland",
+      "away": "Hull City",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.97,
+          "pinnacleProb": 0.47
+        },
+        {
+          "market": "X",
+          "best": 3.35,
+          "pinnacleProb": 0.2961
+        },
+        {
+          "market": "2",
+          "best": 3.88,
+          "pinnacleProb": 0.2339
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "560722",
+      "comp": "PL",
+      "kickoff": "2027-01-02T17:30:00Z",
+      "home": "Bournemouth",
+      "away": "Aston Villa",
+      "markets": [
+        {
+          "market": "1",
+          "best": 2.25,
+          "pinnacleProb": 0.4317
         },
         {
           "market": "X",
           "best": 3.7,
-          "pinnacleProb": 0.2562
+          "pinnacleProb": 0.2618
         },
         {
           "market": "2",
-          "best": 3.22,
-          "pinnacleProb": 0.2759
+          "best": 2.9,
+          "pinnacleProb": 0.3064
         },
         {
           "market": "O2.5",
@@ -308,26 +274,26 @@
       ]
     },
     {
-      "matchId": "560704",
+      "matchId": "560728",
       "comp": "PL",
-      "kickoff": "2026-12-27T19:00:00Z",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
+      "kickoff": "2027-01-03T14:00:00Z",
+      "home": "Chelsea",
+      "away": "Newcastle",
       "markets": [
         {
           "market": "1",
-          "best": 6.25,
-          "pinnacleProb": 0.1297
+          "best": 1.72,
+          "pinnacleProb": 0.5357
         },
         {
           "market": "X",
-          "best": 4.8,
-          "pinnacleProb": 0.1939
+          "best": 4,
+          "pinnacleProb": 0.2394
         },
         {
           "market": "2",
-          "best": 1.4,
-          "pinnacleProb": 0.6765
+          "best": 4,
+          "pinnacleProb": 0.225
         },
         {
           "market": "O2.5",
@@ -342,36 +308,1090 @@
       ]
     },
     {
-      "matchId": "567395",
-      "comp": "PPL",
-      "kickoff": "2026-12-27T15:30:00Z",
-      "home": "Santa Clara",
-      "away": "Amadora",
+      "matchId": "560731",
+      "comp": "PL",
+      "kickoff": "2027-01-03T16:30:00Z",
+      "home": "Man City",
+      "away": "Tottenham",
       "markets": [
         {
           "market": "1",
-          "best": 1.88,
-          "pinnacleProb": 0.4883
+          "best": 1.64,
+          "pinnacleProb": 0.5722
+        },
+        {
+          "market": "X",
+          "best": 4.1,
+          "pinnacleProb": 0.2275
+        },
+        {
+          "market": "2",
+          "best": 4.6,
+          "pinnacleProb": 0.2002
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "558473",
+      "comp": "SA",
+      "kickoff": "2027-01-02T11:30:00Z",
+      "home": "Cagliari",
+      "away": "Genoa",
+      "markets": [
+        {
+          "market": "1",
+          "best": 2.6,
+          "pinnacleProb": 0.3529
+        },
+        {
+          "market": "X",
+          "best": 3,
+          "pinnacleProb": 0.3192
+        },
+        {
+          "market": "2",
+          "best": 2.8,
+          "pinnacleProb": 0.3279
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "558478",
+      "comp": "SA",
+      "kickoff": "2027-01-02T14:00:00Z",
+      "home": "Fiorentina",
+      "away": "Lazio",
+      "markets": [
+        {
+          "market": "1",
+          "best": 3.5,
+          "pinnacleProb": 0.267
+        },
+        {
+          "market": "X",
+          "best": 3.9,
+          "pinnacleProb": 0.2411
+        },
+        {
+          "market": "2",
+          "best": 1.89,
+          "pinnacleProb": 0.4919
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "558474",
+      "comp": "SA",
+      "kickoff": "2027-01-02T14:00:00Z",
+      "home": "Torino",
+      "away": "Venezia FC",
+      "markets": [
+        {
+          "market": "1",
+          "best": 2.22,
+          "pinnacleProb": 0.4216
         },
         {
           "market": "X",
           "best": 3.25,
-          "pinnacleProb": 0.2682
+          "pinnacleProb": 0.2965
         },
         {
           "market": "2",
-          "best": 3.6,
-          "pinnacleProb": 0.2435
+          "best": 3.15,
+          "pinnacleProb": 0.2819
         },
         {
           "market": "O2.5",
           "best": null,
-          "pinnacleProb": 0.4701
+          "pinnacleProb": 0.4718
         },
         {
           "market": "U2.5",
           "best": null,
-          "pinnacleProb": 0.5299
+          "pinnacleProb": 0.5282
+        }
+      ]
+    },
+    {
+      "matchId": "558471",
+      "comp": "SA",
+      "kickoff": "2027-01-02T17:00:00Z",
+      "home": "Roma",
+      "away": "Frosinone",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.43,
+          "pinnacleProb": 0.6563
+        },
+        {
+          "market": "X",
+          "best": 5.5,
+          "pinnacleProb": 0.1729
+        },
+        {
+          "market": "2",
+          "best": 5.3,
+          "pinnacleProb": 0.1708
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "558475",
+      "comp": "SA",
+      "kickoff": "2027-01-02T19:45:00Z",
+      "home": "Monza",
+      "away": "Milan",
+      "markets": [
+        {
+          "market": "1",
+          "best": 4.2,
+          "pinnacleProb": 0.223
+        },
+        {
+          "market": "X",
+          "best": 3.75,
+          "pinnacleProb": 0.2526
+        },
+        {
+          "market": "2",
+          "best": 1.78,
+          "pinnacleProb": 0.5244
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "558476",
+      "comp": "SA",
+      "kickoff": "2027-01-03T11:30:00Z",
+      "home": "Inter",
+      "away": "Sassuolo",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.22,
+          "pinnacleProb": 0.7739
+        },
+        {
+          "market": "X",
+          "best": 7,
+          "pinnacleProb": 0.13
+        },
+        {
+          "market": "2",
+          "best": 9.5,
+          "pinnacleProb": 0.0961
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "558470",
+      "comp": "SA",
+      "kickoff": "2027-01-03T14:00:00Z",
+      "home": "Como 1907",
+      "away": "Lecce",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.25,
+          "pinnacleProb": 0.7638
+        },
+        {
+          "market": "X",
+          "best": 6.25,
+          "pinnacleProb": 0.1454
+        },
+        {
+          "market": "2",
+          "best": 9.5,
+          "pinnacleProb": 0.0909
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "558469",
+      "comp": "SA",
+      "kickoff": "2027-01-03T14:00:00Z",
+      "home": "Udinese",
+      "away": "Atalanta",
+      "markets": [
+        {
+          "market": "1",
+          "best": 3.23,
+          "pinnacleProb": 0.2756
+        },
+        {
+          "market": "X",
+          "best": 3.65,
+          "pinnacleProb": 0.2601
+        },
+        {
+          "market": "2",
+          "best": 2,
+          "pinnacleProb": 0.4642
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "558472",
+      "comp": "SA",
+      "kickoff": "2027-01-03T17:00:00Z",
+      "home": "Parma",
+      "away": "Napoli",
+      "markets": [
+        {
+          "market": "1",
+          "best": 6.7,
+          "pinnacleProb": 0.1293
+        },
+        {
+          "market": "X",
+          "best": 4.8,
+          "pinnacleProb": 0.1952
+        },
+        {
+          "market": "2",
+          "best": 1.4,
+          "pinnacleProb": 0.6755
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "558477",
+      "comp": "SA",
+      "kickoff": "2027-01-03T19:45:00Z",
+      "home": "Bologna",
+      "away": "Juventus",
+      "markets": [
+        {
+          "market": "1",
+          "best": 3.9,
+          "pinnacleProb": 0.2374
+        },
+        {
+          "market": "X",
+          "best": 3.5,
+          "pinnacleProb": 0.2807
+        },
+        {
+          "market": "2",
+          "best": 1.93,
+          "pinnacleProb": 0.4819
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "564807",
+      "comp": "PD",
+      "kickoff": "2027-01-02T13:00:00Z",
+      "home": "Rayo Vallecano",
+      "away": "Atleti",
+      "markets": [
+        {
+          "market": "1",
+          "best": 4.6,
+          "pinnacleProb": 0.1941
+        },
+        {
+          "market": "X",
+          "best": 3.95,
+          "pinnacleProb": 0.2362
+        },
+        {
+          "market": "2",
+          "best": 1.64,
+          "pinnacleProb": 0.5697
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "564800",
+      "comp": "PD",
+      "kickoff": "2027-01-02T15:15:00Z",
+      "home": "Levante",
+      "away": "Valencia",
+      "markets": [
+        {
+          "market": "1",
+          "best": 2.55,
+          "pinnacleProb": 0.3571
+        },
+        {
+          "market": "X",
+          "best": 3.25,
+          "pinnacleProb": 0.2961
+        },
+        {
+          "market": "2",
+          "best": 2.65,
+          "pinnacleProb": 0.3469
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": 0.4592
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": 0.5408
+        }
+      ]
+    },
+    {
+      "matchId": "564799",
+      "comp": "PD",
+      "kickoff": "2027-01-02T17:30:00Z",
+      "home": "Real Sociedad",
+      "away": "Osasuna",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.62,
+          "pinnacleProb": 0.5754
+        },
+        {
+          "market": "X",
+          "best": 4.3,
+          "pinnacleProb": 0.2248
+        },
+        {
+          "market": "2",
+          "best": 4.5,
+          "pinnacleProb": 0.1997
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "564805",
+      "comp": "PD",
+      "kickoff": "2027-01-02T20:00:00Z",
+      "home": "Espanyol",
+      "away": "Barça",
+      "markets": [
+        {
+          "market": "1",
+          "best": 13,
+          "pinnacleProb": 0.0614
+        },
+        {
+          "market": "X",
+          "best": 8,
+          "pinnacleProb": 0.1163
+        },
+        {
+          "market": "2",
+          "best": 1.15,
+          "pinnacleProb": 0.8223
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "564806",
+      "comp": "PD",
+      "kickoff": "2027-01-03T13:00:00Z",
+      "home": "Villarreal",
+      "away": "Sevilla FC",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.86,
+          "pinnacleProb": 0.5102
+        },
+        {
+          "market": "X",
+          "best": 3.85,
+          "pinnacleProb": 0.2406
+        },
+        {
+          "market": "2",
+          "best": 3.6,
+          "pinnacleProb": 0.2492
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "564798",
+      "comp": "PD",
+      "kickoff": "2027-01-03T15:15:00Z",
+      "home": "Real Madrid",
+      "away": "Getafe",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.08,
+          "pinnacleProb": 0.8911
+        },
+        {
+          "market": "X",
+          "best": 12,
+          "pinnacleProb": 0.072
+        },
+        {
+          "market": "2",
+          "best": 23,
+          "pinnacleProb": 0.0369
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "564802",
+      "comp": "PD",
+      "kickoff": "2027-01-03T17:30:00Z",
+      "home": "Málaga",
+      "away": "Elche",
+      "markets": [
+        {
+          "market": "1",
+          "best": 2.4,
+          "pinnacleProb": 0.3837
+        },
+        {
+          "market": "X",
+          "best": 3.45,
+          "pinnacleProb": 0.2659
+        },
+        {
+          "market": "2",
+          "best": 2.63,
+          "pinnacleProb": 0.3504
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "564801",
+      "comp": "PD",
+      "kickoff": "2027-01-03T17:30:00Z",
+      "home": "Santander",
+      "away": "Athletic",
+      "markets": [
+        {
+          "market": "1",
+          "best": 4.15,
+          "pinnacleProb": 0.2288
+        },
+        {
+          "market": "X",
+          "best": 4.2,
+          "pinnacleProb": 0.2118
+        },
+        {
+          "market": "2",
+          "best": 1.65,
+          "pinnacleProb": 0.5594
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "564804",
+      "comp": "PD",
+      "kickoff": "2027-01-03T20:00:00Z",
+      "home": "Celta",
+      "away": "Deportivo",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.9,
+          "pinnacleProb": 0.4942
+        },
+        {
+          "market": "X",
+          "best": 3.5,
+          "pinnacleProb": 0.2713
+        },
+        {
+          "market": "2",
+          "best": 4,
+          "pinnacleProb": 0.2345
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": 0.4604
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": 0.5396
+        }
+      ]
+    },
+    {
+      "matchId": "559587",
+      "comp": "FL1",
+      "kickoff": "2027-01-02T16:00:00Z",
+      "home": "Brest",
+      "away": "Marseille",
+      "markets": [
+        {
+          "market": "1",
+          "best": 2.68,
+          "pinnacleProb": 0.3477
+        },
+        {
+          "market": "X",
+          "best": 3.65,
+          "pinnacleProb": 0.2643
+        },
+        {
+          "market": "2",
+          "best": 2.45,
+          "pinnacleProb": 0.388
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "559590",
+      "comp": "FL1",
+      "kickoff": "2027-01-02T20:00:00Z",
+      "home": "Monaco",
+      "away": "Nice",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.9,
+          "pinnacleProb": 0.4961
+        },
+        {
+          "market": "X",
+          "best": 3.7,
+          "pinnacleProb": 0.2533
+        },
+        {
+          "market": "2",
+          "best": 3.6,
+          "pinnacleProb": 0.2506
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "559592",
+      "comp": "FL1",
+      "kickoff": "2027-01-02T20:00:00Z",
+      "home": "Lorient",
+      "away": "Auxerre",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.58,
+          "pinnacleProb": 0.593
+        },
+        {
+          "market": "X",
+          "best": 4,
+          "pinnacleProb": 0.2423
+        },
+        {
+          "market": "2",
+          "best": 5.75,
+          "pinnacleProb": 0.1647
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": 0.4629
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": 0.5371
+        }
+      ]
+    },
+    {
+      "matchId": "559588",
+      "comp": "FL1",
+      "kickoff": "2027-01-02T20:00:00Z",
+      "home": "Troyes",
+      "away": "Stade Rennais",
+      "markets": [
+        {
+          "market": "1",
+          "best": 3.43,
+          "pinnacleProb": 0.2693
+        },
+        {
+          "market": "X",
+          "best": 3.85,
+          "pinnacleProb": 0.246
+        },
+        {
+          "market": "2",
+          "best": 1.93,
+          "pinnacleProb": 0.4847
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "559589",
+      "comp": "FL1",
+      "kickoff": "2027-01-02T20:00:00Z",
+      "home": "Toulouse",
+      "away": "Angers SCO",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.47,
+          "pinnacleProb": 0.6414
+        },
+        {
+          "market": "X",
+          "best": 4.7,
+          "pinnacleProb": 0.2083
+        },
+        {
+          "market": "2",
+          "best": 6,
+          "pinnacleProb": 0.1504
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "559586",
+      "comp": "FL1",
+      "kickoff": "2027-01-03T14:00:00Z",
+      "home": "Le Mans",
+      "away": "Olympique Lyon",
+      "markets": [
+        {
+          "market": "1",
+          "best": 3.8,
+          "pinnacleProb": 0.254
+        },
+        {
+          "market": "X",
+          "best": 3.6,
+          "pinnacleProb": 0.2658
+        },
+        {
+          "market": "2",
+          "best": 1.92,
+          "pinnacleProb": 0.4803
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": 0.4961
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": 0.5039
+        }
+      ]
+    },
+    {
+      "matchId": "559591",
+      "comp": "FL1",
+      "kickoff": "2027-01-03T16:15:00Z",
+      "home": "Paris FC",
+      "away": "Le Havre",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.33,
+          "pinnacleProb": 0.7194
+        },
+        {
+          "market": "X",
+          "best": 5.4,
+          "pinnacleProb": 0.1731
+        },
+        {
+          "market": "2",
+          "best": 7.75,
+          "pinnacleProb": 0.1076
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "559593",
+      "comp": "FL1",
+      "kickoff": "2027-01-03T16:15:00Z",
+      "home": "Lille",
+      "away": "Strasbourg",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.88,
+          "pinnacleProb": 0.5115
+        },
+        {
+          "market": "X",
+          "best": 3.6,
+          "pinnacleProb": 0.2606
+        },
+        {
+          "market": "2",
+          "best": 4,
+          "pinnacleProb": 0.228
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": 0.5039
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": 0.4961
+        }
+      ]
+    },
+    {
+      "matchId": "559585",
+      "comp": "FL1",
+      "kickoff": "2027-01-03T19:45:00Z",
+      "home": "RC Lens",
+      "away": "PSG",
+      "markets": [
+        {
+          "market": "1",
+          "best": 4.75,
+          "pinnacleProb": 0.1925
+        },
+        {
+          "market": "X",
+          "best": 4.6,
+          "pinnacleProb": 0.206
+        },
+        {
+          "market": "2",
+          "best": 1.6,
+          "pinnacleProb": 0.6015
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "567409",
+      "comp": "PPL",
+      "kickoff": "2027-01-02T20:30:00Z",
+      "home": "Sporting CP",
+      "away": "Santa Clara",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.32,
+          "pinnacleProb": 0.7119
+        },
+        {
+          "market": "X",
+          "best": 4.9,
+          "pinnacleProb": 0.1793
+        },
+        {
+          "market": "2",
+          "best": 7.75,
+          "pinnacleProb": 0.1088
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "567396",
+      "comp": "PPL",
+      "kickoff": "2027-01-03T15:30:00Z",
+      "home": "Moreirense",
+      "away": "Acad. Viseu",
+      "markets": [
+        {
+          "market": "1",
+          "best": 2.45,
+          "pinnacleProb": 0.3651
+        },
+        {
+          "market": "X",
+          "best": 3.15,
+          "pinnacleProb": 0.2908
+        },
+        {
+          "market": "2",
+          "best": 2.63,
+          "pinnacleProb": 0.3441
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
+        }
+      ]
+    },
+    {
+      "matchId": "567392",
+      "comp": "PPL",
+      "kickoff": "2027-01-03T20:30:00Z",
+      "home": "Vitória SC",
+      "away": "Rio Ave",
+      "markets": [
+        {
+          "market": "1",
+          "best": 1.5,
+          "pinnacleProb": 0.6075
+        },
+        {
+          "market": "X",
+          "best": 4,
+          "pinnacleProb": 0.2235
+        },
+        {
+          "market": "2",
+          "best": 5.25,
+          "pinnacleProb": 0.1689
+        },
+        {
+          "market": "O2.5",
+          "best": null,
+          "pinnacleProb": null
+        },
+        {
+          "market": "U2.5",
+          "best": null,
+          "pinnacleProb": null
         }
       ]
     }
